@@ -80,6 +80,28 @@ I am a B.Sc. Data Science and Artificial Intelligence student interested in Data
 
 I believe in continuous learning and improving my technical skills through practical projects.
 
+## 📂 My Data Analytics Projects
+
+### 1. Data Wrangling
+Data cleaning, preprocessing, and preparing datasets for analysis.
+
+[View Project 1](https://github.com/dataWithMuskan/ApexPlanet-Task1-Data-Wrangling)
+
+### 2. Exploratory Data Analysis & Business Intelligence
+Exploring datasets, identifying patterns, and presenting business insights.
+
+[View Project 2](https://github.com/dataWithMuskan/ApexPlanet-Task2-EDA-Business-Intelligence)
+
+### 3. Customer Segmentation
+Customer analysis using RFM (Recency, Frequency, Monetary) techniques.
+
+[View Project 3](https://github.com/dataWithMuskan/Customer-Segmentation-RFM-Analysis)
+
+### 4. Data Storytelling & Statistical Validation
+Sales analysis, data visualization, hypothesis testing, and business recommendations.
+
+[View Project 4](https://github.com/dataWithMuskan/ApexPlanet-Task4-Data-Storytelling)
+
 ---
 
 **Thank you for visiting my portfolio!**
