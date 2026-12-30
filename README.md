@@ -126,6 +126,24 @@ Sales analysis, data visualization, hypothesis testing, and business recommendat
 
 Aspiring Data Analyst passionate about transforming raw data into meaningful insights and supporting data-driven business decisions. Continuously learning and building practical analytical skills through hands-on projects.
 
+## 👩‍💻 About Me
+
+Hi, I'm **Muskan Yadav**, an aspiring Data Analyst with an interest in data analytics, business intelligence, and data-driven problem-solving.
+
+I enjoy working with data, discovering patterns, creating visualizations, and converting analytical findings into meaningful business insights.
+
+Currently pursuing B.Sc. in Data Science and Artificial Intelligence and continuously improving my technical and analytical skills through practical projects.
+
+## 📬 Connect With Me
+
+- **GitHub:** [dataWithMuskan](https://github.com/dataWithMuskan)
+- **LinkedIn:** [My LinkedIn Profile](https://www.linkedin.com/in/muskan-yadav-28a73042b/)
+
+---
+
+⭐ Thank you for visiting my portfolio!
+
+
 ---
 
 **Thank you for visiting my portfolio!**
