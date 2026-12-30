@@ -41,7 +41,7 @@ Analysed sales performance, customer revenue, category trends, and business patt
 
 **Skills:** Statistical Analysis, Welch's t-test, Data Storytelling, Business Recommendations
 
-[Add Project 4 Repository Link Here]
+[View Project 4](https://github.com/dataWithMuskan/ApexPlanet-Task4-Data-Storytelling)
 
 ## 🛠️ Technical Skills
 
@@ -101,6 +101,30 @@ Customer analysis using RFM (Recency, Frequency, Monetary) techniques.
 Sales analysis, data visualization, hypothesis testing, and business recommendations.
 
 [View Project 4](https://github.com/dataWithMuskan/ApexPlanet-Task4-Data-Storytelling)
+
+## 🛠️ Technical Skills
+
+- **Programming:** Python, SQL, R
+- **Data Analysis:** Pandas, NumPy, Exploratory Data Analysis
+- **Data Visualization:** Matplotlib, Power BI, Tableau
+- **Database Management:** MySQL
+- **Microsoft Tools:** Excel, Advanced Excel
+- **Statistical Analysis:** Descriptive Statistics, Hypothesis Testing, RFM Analysis
+- **Tools:** Jupyter Notebook, Git, GitHub
+
+## 📚 Key Learnings
+
+- Data cleaning and preprocessing techniques.
+- Exploring datasets to identify meaningful patterns and trends.
+- Performing customer segmentation using RFM analysis.
+- Creating visualizations and business intelligence dashboards.
+- Applying statistical methods to validate business hypotheses.
+- Communicating analytical findings through data storytelling.
+- Translating data insights into practical business recommendations.
+
+## 🎯 Career Objective
+
+Aspiring Data Analyst passionate about transforming raw data into meaningful insights and supporting data-driven business decisions. Continuously learning and building practical analytical skills through hands-on projects.
 
 ---
 
